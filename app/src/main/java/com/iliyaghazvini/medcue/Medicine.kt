@@ -10,7 +10,8 @@ data class Medicine(
     val dosage: String,
     val intervalHours: Int,
     val nextDoseAt: Long,
-    val enabled: Boolean = true
+    val enabled: Boolean = true,
+    val colorHex: String = "#176B5B"
 )
 
 @Entity(tableName = "dose_logs")
