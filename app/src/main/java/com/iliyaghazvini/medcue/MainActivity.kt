@@ -51,7 +51,7 @@ private val medicineColors = listOf(
 )
 
 private fun safeColor(hex: String): Color = try { Color(AndroidColor.parseColor(hex)) } catch (_: Exception) { Color(0xFF176B5B) }
-private fun cleanField(value: String) = value.replace("\\r", " ").replace("\\n", " ").trim()
+private fun cleanField(value: String) = value.replace("\r", " ").replace("\n", " ").trim()
 
 private fun exportSchedules(items: List<Medicine>): String = buildString {
     appendLine("MEDCUE SCHEDULES")
